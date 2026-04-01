@@ -1,0 +1,32 @@
+"""
+-------------------------------------------------------
+Lab/Assignment  Testing
+-------------------------------------------------------
+Author:  Mwilu Siakachoma
+ID:      169107092
+Email:   siak7092@mylaurier.ca
+Version: 2025-10-04
+-------------------------------------------------------
+"""
+New Student:
+Name:      David, Brown
+ID:        123456
+Birthdate: 1962-10-25
+----------------------------------------
+Test Getters
+Forename: David
+Surname: Brown
+ID: 123456
+Birthdate: 1962-10-25
+----------------------------------------
+Test Setters
+Updated Student:
+Name:      Bob, Jim
+ID:        999999
+Birthdate: 2022-10-25
+----------------------------------------
+Test compareTo
+Compare student 1 to student 2: -1
+Compare student 2 to student 3: -15
+Compare student 3 to student 1: 0
+Compare student 4 to student 1: 0

@@ -1,0 +1,42 @@
+"""
+-------------------------------------------------------
+Lab/Assignment  Testing
+-------------------------------------------------------
+Author:  Mwilu Siakachoma
+ID:      169107092
+Email:   siak7092@mylaurier.ca
+Version: 2025-11-17
+-------------------------------------------------------
+"""
+Spinner: February
+Spinner: March
+Spinner: April
+Spinner: May
+Spinner: June
+Spinner: July
+Slider: 100
+Slider: 63
+Push Me
+Push Me
+Push Me
+Radio Button: Star Trek
+Radio Button: Star Trek
+Radio Button: Star Trek
+Radio Button: Star Wars
+Radio Button: Star Trek
+Radio Button: Star Trek
+Checkbox: [Mustard]
+Checkbox: []
+Checkbox: [Mustard]
+Checkbox: []
+Checkbox: [Mustard]
+Checkbox: []
+Checkbox: [Mustard]
+Checkbox: []
+Checkbox: [Onions]
+Radio Button: Star Wars
+Checkbox: [Onions, Ketchup]
+Checkbox: [Onions, Ketchup, Mustard]
+Checkbox: [Onions, Ketchup]
+Checkbox: [Ketchup]
+Checkbox: []

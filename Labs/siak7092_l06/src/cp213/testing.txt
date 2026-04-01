@@ -1,0 +1,46 @@
+"""
+-------------------------------------------------------
+Lab/Assignment  Testing
+-------------------------------------------------------
+Author:  Mwilu Siakachoma
+ID:      169107092
+Email:   siak7092@mylaurier.ca
+Version: 2025-11-12
+-------------------------------------------------------
+"""
+
+Test scannerTest
+
+Enter an integer ('Quit' to stop):7
+Enter an integer ('Quit' to stop):5
+Enter an integer ('Quit' to stop):0
+Enter an integer ('Quit' to stop):u
+That is not an integer!
+Enter an integer ('Quit' to stop):e4
+That is not an integer!
+Enter an integer ('Quit' to stop):2
+Enter an integer ('Quit' to stop):quit
+Total: 14
+Total: 14
+
+----------------------------------------
+Test stringPrinter
+
+*****
+
+getMessage:
+Please Enter a Positive Number!
+
+toString:
+java.lang.Exception: Please Enter a Positive Number!
+
+printStackTrace:
+java.lang.Exception: Please Enter a Positive Number!
+	at cp213.ExceptionsTest.stringPrinter(ExceptionsTest.java:105)
+	at cp213.ExceptionsTest.main(ExceptionsTest.java:33)
+
+	
+
+Answer to Question:
+Difference between getMessage and toString is that:
+getMessage just displays the error text passed to the exception while the toString shows the name of the exception with the error text.
